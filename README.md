@@ -1,5 +1,7 @@
 # Cloud Resource Monitoring Dashboard
 
+🚀 **Live Demo:** https://cloud-resource-monitoring-dashboard.onrender.com
+
 A Flask dashboard that displays illustrative demo metrics by default and can query Azure Monitor for a real Azure resource.
 
 ## Features
@@ -23,4 +25,4 @@ A Flask dashboard that displays illustrative demo metrics by default and can que
 5. Enter the resource ID in the dashboard and select **Query Azure**.
 
 ## Important
-Demo metrics are fake sample values. Live Azure queries require a valid resource, permissions and authentication. Azure resources may cost money; check pricing and budgets before provisioning anything. The starter queries CPU only; extend it for other metrics supported by your resource type.
+Demo metrics are illustrative sample values, not real measurements. Live Azure queries require a valid resource, permissions and authentication. The hosted demo uses demo mode unless its hosting environment is separately configured with Azure credentials. Azure resources may cost money; check pricing and budgets before provisioning anything. The starter queries CPU only; extend it for other metrics supported by your resource type.
